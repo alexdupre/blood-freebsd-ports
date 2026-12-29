@@ -1,0 +1,19 @@
+[
+{ type: install
+  message: <<EOM
+On amd64, programs built by Blood target x86-64-v3 by default and need an
+AVX2-capable CPU (Intel Haswell or AMD Zen and newer). Set BLOOD_CPU=generic
+when running "blood build" to target any amd64 CPU.
+
+Fetching remote Blood package dependencies needs Git (devel/git), and
+WebAssembly builds need LLVM 23 (devel/llvm23). The GIT and LLVM options of
+this port install them.
+
+Blood is early pre-alpha. The ownership checker has known gaps, and its
+cryptography and TLS are unaudited. Do not use them in production.
+
+Please report FreeBSD-specific issues to
+https://github.com/alexdupre/blood/issues.
+EOM
+}
+]
